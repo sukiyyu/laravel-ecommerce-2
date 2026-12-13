@@ -8,11 +8,12 @@ use App\Models\Category;
 class Product extends Model
 {
     protected $fillable = [
-        'name',
-        'description',
-        'price',
-        'category_id'
-    ];
+    'category_id',
+    'name',
+    'price',
+    'stock',
+    'description'
+];
 
     public function category()
     {
